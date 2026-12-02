@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервісний Центр</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="java.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="index.html" class="header__logo">
+                <img class="logo__icon" src="img/tech.png" alt="">
+                <span>Сервісний<br>Центр</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link nav__link--active">Про нас</a></li>
+                    <li class="nav__item"><a href="#fact" class="nav__link">Що ми дізналися</a></li>
+                    <li class="nav__item"><a href="#polomki" class="nav__link">Найчастіші поломки</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+            <button class="burger" type="button" aria-label="Меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+        </header>
+
+        <main class="main">
+            <section class="hero" id="hero">
+                <div class="hero__info">
+                    <h1 class="hero__title">Про нас</h1>
+                    <p class="hero__text">Ми зібрали інформацію про комп'ютери,<br>принтери та їхні складові, щоб дізнатися,<br>як вони працюють і що найчастіше ламається.</p>
+                    <a href="#fact" class="hero__btn">Дізнатися більше →</a>
+                </div>
+                <div class="hero__pic">
+                    <img src="img/desk.jpg" alt="Принтер на столі">
+                    <img class="hero__gear" src="img/shest.png" alt="">
+                </div>
+            </section>
+
+            <section class="facts" id="fact">
+                <div class="facts__head">
+                    
+                    <img class="facts__icon" src="img/printer.jpg" alt="">
+                    <h2 class="facts__title">Цікаві факти</h2>
+                </div>
+                <p class="facts__sub">Про принтери, які ти міг не знати!</p>
+
+                <div class="facts__grid">
+                    <article class="card">
+                        <img src="img/big.jpg" alt="Великий принтер">
+                        <h3 class="card__title">Перший принтер</h3>
+                        <p class="card__text">Перший принтер з'явився ще в 1971 році. Він був величезним і друкував лише текст.</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/desk.jpg" alt="Принтер друкує фото">
+                        <h3 class="card__title">Чим відрізняються принтери?</h3>
+                        <p class="card__text">Існують лазерні та струменеві принтери. Лазерні швидші і дешевші в аркуші, а струменеві краще підходять для фото.</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/ink.jpg" alt="Кольорові чорнила">
+                        <h3 class="card__title">Чорнило — не лише для кольору</h3>
+                        <p class="card__text">У кольорових принтерах використовують 4 кольори: блакитний, пурпуровий, жовтий і чорний.</p>
+                    </article>
+                    <article class="card" id="polomki">
+                        <img src="img/paper.jpg" alt="Папір у принтері">
+                        <h3 class="card__title">Найчастіше ламається…</h3>
+                        <p class="card__text">Найпоширеніша проблема — застрягання паперу. Це трапляється через неправильне використання або пил.</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/toner.jpg" alt="Картридж з тонером">
+                        <h3 class="card__title">Що таке тонер?</h3>
+                        <p class="card__text">У лазерних принтерах використовують тонер — порошок, який переноситься на папір за допомогою тепла.</p>
+                    </article>
+                    <article class="card">
+                        <img src="img/multi.jpg" alt="Багатофункціональний принтер">
+                        <h3 class="card__title">Багатофункціональність</h3>
+                        <p class="card__text">Сучасні принтери можуть не тільки друкувати, але й сканувати, копіювати і навіть надсилати факси!</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" id="contacts">
+            
+            <div class="footer__contacts">
+                <p class="footer__name">
+                    
+                    Контакти
+                </p>
+                <p>
+                    <img src="img/1.png" alt="">
+                    +888 6 71 2
+                </p>
+                <p>
+                    <img src="img/1.png " alt="">
+                    +777 472 53
+                </p>
+            </div>
+            <div class="footer__brand">
+                СІНТ
+                
+            </div>
+        </footer>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
